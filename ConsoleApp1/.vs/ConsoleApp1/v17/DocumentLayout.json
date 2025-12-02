@@ -1,0 +1,176 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\project\\Asp\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{20C64AD6-7106-4D92-BC63-991CBDE255E5}|ConsoleApp1.csproj|E:\\project\\Asp\\ConsoleApp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20C64AD6-7106-4D92-BC63-991CBDE255E5}|ConsoleApp1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C64AD6-7106-4D92-BC63-991CBDE255E5}|ConsoleApp1.csproj|e:\\project\\asp\\consoleapp1\\danangapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20C64AD6-7106-4D92-BC63-991CBDE255E5}|ConsoleApp1.csproj|solutionrelative:danangapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|ConsoleApp1||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C64AD6-7106-4D92-BC63-991CBDE255E5}|ConsoleApp1.csproj|e:\\project\\asp\\consoleapp1\\giaychungsinhrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20C64AD6-7106-4D92-BC63-991CBDE255E5}|ConsoleApp1.csproj|solutionrelative:giaychungsinhrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C64AD6-7106-4D92-BC63-991CBDE255E5}|ConsoleApp1.csproj|e:\\project\\asp\\consoleapp1\\giaybaoturequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20C64AD6-7106-4D92-BC63-991CBDE255E5}|ConsoleApp1.csproj|solutionrelative:giaybaoturequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C64AD6-7106-4D92-BC63-991CBDE255E5}|ConsoleApp1.csproj|e:\\project\\asp\\consoleapp1\\giaybaotukysorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20C64AD6-7106-4D92-BC63-991CBDE255E5}|ConsoleApp1.csproj|solutionrelative:giaybaotukysorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C64AD6-7106-4D92-BC63-991CBDE255E5}|ConsoleApp1.csproj|e:\\project\\asp\\consoleapp1\\gcskysorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20C64AD6-7106-4D92-BC63-991CBDE255E5}|ConsoleApp1.csproj|solutionrelative:gcskysorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C64AD6-7106-4D92-BC63-991CBDE255E5}|ConsoleApp1.csproj|E:\\project\\Asp\\ConsoleApp1\\tokenresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20C64AD6-7106-4D92-BC63-991CBDE255E5}|ConsoleApp1.csproj|solutionrelative:tokenresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C64AD6-7106-4D92-BC63-991CBDE255E5}|ConsoleApp1.csproj|e:\\project\\asp\\consoleapp1\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConsoleApp1",
+              "DocumentMoniker": "E:\\project\\Asp\\ConsoleApp1\\ConsoleApp1.csproj",
+              "RelativeDocumentMoniker": "ConsoleApp1.csproj",
+              "ToolTip": "E:\\project\\Asp\\ConsoleApp1\\ConsoleApp1.csproj",
+              "RelativeToolTip": "ConsoleApp1.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-02T04:31:53.236Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GiayBaoTuKySoRequest.cs",
+              "DocumentMoniker": "E:\\project\\Asp\\ConsoleApp1\\GiayBaoTuKySoRequest.cs",
+              "RelativeDocumentMoniker": "GiayBaoTuKySoRequest.cs",
+              "ToolTip": "E:\\project\\Asp\\ConsoleApp1\\GiayBaoTuKySoRequest.cs",
+              "RelativeToolTip": "GiayBaoTuKySoRequest.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAcwBMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T06:52:23.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GiayBaoTuRequest.cs",
+              "DocumentMoniker": "E:\\project\\Asp\\ConsoleApp1\\GiayBaoTuRequest.cs",
+              "RelativeDocumentMoniker": "GiayBaoTuRequest.cs",
+              "ToolTip": "E:\\project\\Asp\\ConsoleApp1\\GiayBaoTuRequest.cs",
+              "RelativeToolTip": "GiayBaoTuRequest.cs",
+              "ViewState": "AQIAADsAAAAAAAAAAAAcwEkAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T06:45:14.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GcsKySoRequest.cs",
+              "DocumentMoniker": "E:\\project\\Asp\\ConsoleApp1\\GcsKySoRequest.cs",
+              "RelativeDocumentMoniker": "GcsKySoRequest.cs",
+              "ToolTip": "E:\\project\\Asp\\ConsoleApp1\\GcsKySoRequest.cs",
+              "RelativeToolTip": "GcsKySoRequest.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAcwBYAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T04:51:20.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GiayChungSinhRequest.cs",
+              "DocumentMoniker": "E:\\project\\Asp\\ConsoleApp1\\GiayChungSinhRequest.cs",
+              "RelativeDocumentMoniker": "GiayChungSinhRequest.cs",
+              "ToolTip": "E:\\project\\Asp\\ConsoleApp1\\GiayChungSinhRequest.cs",
+              "RelativeToolTip": "GiayChungSinhRequest.cs",
+              "ViewState": "AQIAAJcAAAAAAAAAAAAwwCoAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T04:43:09.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DanangApi.cs",
+              "DocumentMoniker": "E:\\project\\Asp\\ConsoleApp1\\DanangApi.cs",
+              "RelativeDocumentMoniker": "DanangApi.cs",
+              "ToolTip": "E:\\project\\Asp\\ConsoleApp1\\DanangApi.cs",
+              "RelativeToolTip": "DanangApi.cs",
+              "ViewState": "AQIAADsBAAAAAAAAAAAswEIBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T04:31:12.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\project\\Asp\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\project\\Asp\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAACwAAAAAAAAAAAAAADIAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T04:30:50.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TokenResponse.cs",
+              "DocumentMoniker": "E:\\project\\Asp\\ConsoleApp1\\TokenResponse.cs",
+              "RelativeDocumentMoniker": "TokenResponse.cs",
+              "ToolTip": "E:\\project\\Asp\\ConsoleApp1\\TokenResponse.cs",
+              "RelativeToolTip": "TokenResponse.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T04:31:40.285Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 300,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6d4078d1-5951-4ed1-ac0e-0a8099c1cce5}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
